@@ -220,7 +220,7 @@ export default function Home() {
   };
 
   return (
-    <div className="relative flex min-h-screen w-full justify-center px-4 pb-16 pt-12 sm:px-8 lg:px-12">
+  <div className="relative flex min-h-screen w-full justify-center px-4 pb-16 pt-12 sm:px-6 md:px-8 lg:px-12">
       <div className="absolute inset-0 z-0 opacity-40">
         <div className="grid h-full w-full grid-cols-12 grid-rows-12 blur-3xl">
           <div className="col-span-4 bg-sky-500/25" />
@@ -228,12 +228,12 @@ export default function Home() {
           <div className="col-span-4 bg-fuchsia-500/20" />
         </div>
       </div>
-      <main className="relative z-10 flex w-full max-w-6xl flex-col gap-10 lg:flex-row">
+  <main className="relative z-10 flex w-full max-w-6xl flex-col gap-10 lg:flex-row">
         <motion.aside
           initial={{ opacity: 0, y: 32 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, ease: "easeOut" }}
-          className="glow-ring flex w-full flex-col gap-8 rounded-3xl border border-slate-800/60 bg-slate-950/60 px-6 py-8 backdrop-blur-xl lg:max-w-xs"
+          className="glow-ring flex w-full flex-col gap-8 rounded-3xl border border-slate-800/60 bg-slate-950/60 px-5 py-8 backdrop-blur-xl sm:px-6 lg:max-w-xs"
         >
           <div className="flex items-center gap-4">
             <div className="flex h-16 w-16 items-center justify-center rounded-2xl border border-slate-700/80 bg-slate-900/70">
@@ -252,7 +252,7 @@ export default function Home() {
               <ProgressBar progress={progressPercentage} />
               <p className="mt-1 text-sm text-slate-400">{progressPercentage}% mastered</p>
             </div>
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
               <ScoreTile label="Streak" value={`${streak}`} />
               <ScoreTile label="Stages" value={`${completedCount}/${stageCount}`} />
               <StagePulseTile badge={activeStage.badge} concept={activeStage.concept} />
@@ -452,7 +452,7 @@ export default function Home() {
                 </div>
               </div>
 
-              <div className="grid gap-8 px-8 py-8 lg:grid-cols-[1.2fr_1fr] lg:gap-12">
+              <div className="grid gap-8 px-4 py-8 sm:px-6 md:px-8 lg:grid-cols-[1.2fr_1fr] lg:gap-12">
                 <div className="space-y-8">
                   {activeStage.knowledge.length > 0 && (
                     <div className={`rounded-2xl border bg-slate-950/70 p-6 text-sm text-slate-200 ${activeStage.theme.accent}`}>
